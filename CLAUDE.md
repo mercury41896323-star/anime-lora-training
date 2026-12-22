@@ -4,11 +4,8 @@
 AI Anime Studio is a Windows-first, resource-conscious anime production and learning pipeline. It coordinates assets, character identity, datasets, training, image/video generation, shots, and editing handoff. It is not intended to be only a prompt-to-video wrapper.
 
 ## Read before substantial work
-- `docs/shared-knowledge/PROJECT_OVERVIEW.md`
-- `docs/shared-knowledge/CURRENT_STATUS.md`
-- `docs/shared-knowledge/DESIGN_DECISIONS.md`
-- `docs/shared-knowledge/TODO.md`
-- For ChatGPT handoff: `docs/shared-knowledge/CHATGPT_HANDOVER.md`
+- `docs/shared-knowledge/ANIMESTUDIO_MASTER.md` — consolidated project overview, PC environment, status snapshot, design decisions, history, TODO, handover, and sync workflow.
+- The other files under `docs/shared-knowledge/` are the original detailed notes and may be consulted when needed.
 
 Source code and current tests are authoritative for implementation. Shared documents summarize intent and status; verify them against code before changing behavior.
 
